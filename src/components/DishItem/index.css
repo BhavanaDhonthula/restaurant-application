@@ -1,0 +1,100 @@
+.dish-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px !important;
+  border: 1px solid grey;
+  border-radius: 5px;
+  margin: 10px !important;
+}
+
+.content-container {
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.dish-type-img-container {
+  width: 20%;
+}
+
+.main-content-container {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.dish-name {
+  color: black;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.dish-currency-price {
+  color: grey;
+  font-weight: 500;
+}
+
+.description-calories-container {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.dish-description {
+  color: #3f373750;
+  font-weight: 400;
+}
+
+.dish-calories {
+  color: orange;
+  font-weight: 500;
+}
+
+.add-remove-quantity-container {
+  display: flex;
+  background-color: green;
+  color: white;
+  justify-content: space-around;
+  border-radius: 25px;
+  padding: 0px;
+  width: 50%;
+}
+
+.quant-modify-btn {
+  border: none;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.availability-status {
+  color: red;
+  font-weight: 400;
+}
+
+.customizations-link {
+  color: #621fe9;
+  font-weight: 400;
+  cursor: pointer;
+  text-decoration: none;
+}
+.img-container {
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.dish-type-img {
+  width: 50px;
+  height: 50px;
+}
+
+.dish-quantity {
+  font-size: 16px;
+  color: white;
+}
